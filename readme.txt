@@ -1,0 +1,42 @@
+=== Disable Fatal Error Handler ===
+Contributors: giuse
+Tags: disable fatal error handler
+Requires at least: 4.6
+Tested up to: 5.6
+Stable tag: 0.0.1
+Requires PHP: 5.6
+License: GPLv2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+
+Your website will not send any email in case of fatal errors.
+
+
+
+== Description ==
+
+Activating Disable Fatal Error Handler your website will not send any email in case of fatal errors.
+
+When you work on a website and you don't want the administrators receive an email every time the website triggers a fatal error, just activate this plugin.
+
+Disable Fatal Error Handler includes 1 single line of code. You would not need this plugin if you remembered that line of code.
+
+In my case I prefer remembering "Disable Fatal Error Handler", search it in the plugins page, install and activate it, and that's it.
+
+
+
+
+
+== Installation ==
+
+1. Upload the entire `disable-fatal-error-handler` folder to the `/wp-content/plugins/` directory or install it using the usual installation button in the Plugins administration page.
+2. Activate the plugin through the 'Plugins' menu in WordPress.
+3. After successful activation you will be automatically redirected to the plugin global settings page.
+4. All done. Good job!
+
+
+
+
+== Changelog ==
+
+= 0.0.1 =
+* First release
