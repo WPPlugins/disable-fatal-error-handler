@@ -5,7 +5,7 @@ Description: Your website will not send any email in case of fatal errors.
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
 Domain Path: /languages/
-Version: 0.0.1
+Version: 0.0.2
 Text Domain: dfeh
 Domain Path: /languages/
 
@@ -21,4 +21,17 @@ GNU General Public License for more details.
 */
 defined( 'ABSPATH' ) ||  exit; // Exit if accessed directly
 
-add_filter( 'wp_fatal_error_handler_enabled', '__return_false', PHP_INT_MAX ); //No more emails on fatal errors
+//Actions triggered after plugin activation
+function eos_dfeh_plugin_activation(){
+	require untrailingslashit( dirname( __FILE__ ) ).'/dfeh-file.php';
+  eos_dfeh_update_wp_config( "define( 'WP_DISABLE_FATAL_ERROR_HANDLER',true );" );
+}
+register_activation_hook( __FILE__, 'eos_dfeh_plugin_activation' );
+
+
+//Actions triggered after plugin deaactivation
+function eos_dfeh_plugin_deactivation(){
+  require untrailingslashit( dirname( __FILE__ ) ).'/dfeh-file.php';
+  eos_dfeh_update_wp_config( "" );
+}
+register_deactivation_hook( __FILE__, 'eos_dfeh_plugin_deactivation' );
