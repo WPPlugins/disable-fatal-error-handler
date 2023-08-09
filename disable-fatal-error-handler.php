@@ -1,12 +1,12 @@
 <?php
 /*
 Plugin Name: Disable Fatal Error Handler
-Description: Your website will not send any email in case of fatal errors.
+Description: Your website will not send any email in case of a fatal errors.
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
 Domain Path: /languages/
-Version: 0.0.2
-Text Domain: dfeh
+Version: 0.0.3
+Text Domain: disable-fatal-error-handler
 Domain Path: /languages/
 
 */

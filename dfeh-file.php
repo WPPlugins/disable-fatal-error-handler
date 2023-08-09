@@ -53,11 +53,13 @@ function eos_dfeh_update_wp_config( $new_line ){
     if( '' !== $new_line ){
   	   array_unshift( $config_file, "<?php\r\n",$new_line );
     }
-  	// Insert the constant in wp-config.php file.
-  	foreach( $config_file as $new_line ) {
-  		@fwrite( $handle, $new_line );
-  	}
-  	@fclose( $handle );
+    if( is_resource( $handle ) ){
+    	// Insert the constant in wp-config.php file.
+    	foreach( $config_file as $new_line ) {
+    		@fwrite( $handle, $new_line );
+    	}
+    	@fclose( $handle );
+    }
   }
   else{
     echo 'Disable Fatal Error Handler was trying to update the file wp-config.php but it looks you have no access to the file';
