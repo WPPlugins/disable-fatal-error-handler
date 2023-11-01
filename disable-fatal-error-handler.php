@@ -4,7 +4,6 @@ Plugin Name: Disable Fatal Error Handler
 Description: Your website will not send any email in case of a fatal errors.
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
-Plugin URI: https://josemortellaro.com/
 Domain Path: /languages/
 Version: 0.0.4
 Text Domain: disable-fatal-error-handler
